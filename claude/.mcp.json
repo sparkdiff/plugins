@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "sparkdiff": {
+      "command": "${CLAUDE_PLUGIN_ROOT}/scripts/start-spark-mcp.sh",
+      "env": {
+        "SPARK_PLUGIN_TOKEN": "${user_config.spark_token}"
+      }
+    }
+  }
+}

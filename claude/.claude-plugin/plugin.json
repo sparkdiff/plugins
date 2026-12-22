@@ -1,0 +1,19 @@
+{
+  "name": "sparkdiff",
+  "version": "0.1.0",
+  "description": "Submit work to SparkDiff for review with the context a reviewer needs, and answer reviewers' questions, through SparkDiff's MCP server and its skill.",
+  "author": {
+    "name": "SparkDiff"
+  },
+  "license": "Apache-2.0",
+  "userConfig": {
+    "spark_token": {
+      "type": "string",
+      "title": "SparkDiff agent token",
+      "description": "The token SparkDiff's MCP server authors with. Left empty, the server uses SPARK_TOKEN from the environment Claude Code started in.",
+      "sensitive": true,
+      "required": false,
+      "default": ""
+    }
+  }
+}

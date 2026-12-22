@@ -1,0 +1,15 @@
+{
+  "name": "sparkdiff",
+  "description": "SparkDiff's plugin for Claude Code.",
+  "owner": {
+    "name": "SparkDiff"
+  },
+  "plugins": [
+    {
+      "name": "sparkdiff",
+      "source": "./claude",
+      "description": "SparkDiff's skill, MCP server and two context hooks for Claude Code.",
+      "version": "0.1.0"
+    }
+  ]
+}

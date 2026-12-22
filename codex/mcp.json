@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "sparkdiff": {
+      "type": "stdio",
+      "command": "./scripts/start-spark-mcp.sh"
+    }
+  }
+}

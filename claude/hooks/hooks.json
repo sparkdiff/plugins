@@ -1,0 +1,28 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"${CLAUDE_PLUGIN_ROOT}\"/hooks/session-start.sh",
+            "timeout": 5
+          }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "if": "Bash(spark submit *)",
+            "command": "\"${CLAUDE_PLUGIN_ROOT}\"/hooks/pre-submit.sh",
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  }
+}
